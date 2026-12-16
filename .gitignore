@@ -1,0 +1,13 @@
+/agent-skills/
+/harshaneel-humanize/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.txt
+!requirements.txt
+*.log
